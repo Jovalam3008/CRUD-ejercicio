@@ -73,4 +73,4 @@ git commit -m "Implementa CRUD con Streamlit y Supabase"
 - Los formularios usan limites del lado de Streamlit y validacion del lado servidor en `validators.py`.
 - La eliminacion solicita confirmacion escribiendo `ELIMINAR`.
 - Las credenciales se guardan en secretos locales, no en el repositorio.
-# IDL3-desarrollo
+
